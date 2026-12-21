@@ -1,0 +1,13 @@
+services:
+  - type: web
+    name: crema
+    runtime: node
+    plan: free
+    buildCommand: corepack enable && pnpm install --frozen-lockfile && pnpm run build
+    startCommand: pnpm start
+    healthCheckPath: /
+    envVars:
+      - key: NODE_ENV
+        value: production
+      - key: DGIS_KEY
+        sync: false

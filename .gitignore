@@ -1,0 +1,7 @@
+crema-settings.txt
+.env
+
+
+node_modules/
+dist/
+Crema-site.zip
